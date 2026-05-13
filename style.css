@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: whitesmoke;
+}
+
+.Card {
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 10px 5px 5px rgba(0, 0, 0, 0.118);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.title {
+    font-size: 25px;
+    font-weight: bolder;
+    margin-bottom: 25px;
+}
+
+div {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+#taskInput {
+    padding: 1.2rem;
+    width: 18rem;
+    border: 1.5px solid gray;
+    border-radius: 3rem;
+    font-weight: bold;
+}
+
+#add-btn {
+    width: 6rem;
+    border-radius: 3rem;
+    cursor: pointer;
+    padding: 1rem;
+    background: orangered;
+    color: white;
+    font-weight: bold;
+    border: 1.5px solid black;
+    font-size: 1rem;
+}
+
+.edit-btn {
+    cursor: pointer;
+    border-radius: 0.5rem;
+    padding:5px;
+    font-size: 1.25rem;
+}
+
+.edit-btn:hover{
+    background-color:lightblue;
+}
+
+.delete-btn {
+    cursor: pointer;
+    border-radius: 0.5rem;
+    padding:5px;
+    font-size: 1.25rem;
+}
+
+.delete-btn:hover{
+   background-color:red ;
+}
+
+ul {
+    padding: 1rem;
+    width: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: 200px;
+    list-style: none;
+    font-size:1.25rem;
+}
+
+li {
+    list-style-type: none;
+    margin: 1rem;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 0.25rem;
+}
